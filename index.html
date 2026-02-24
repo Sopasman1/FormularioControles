@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Formulario</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+
+<script>
+function actualizarRange(valor){
+    document.getElementById("valorRange").value = valor;
+}
+</script>
+
+</head>
+<body>
+
+<div class="container py-4">
+<div class="card shadow-lg p-4 animate">
+
+<h2 class="text-center mb-4">
+<i class="bi bi-ui-checks-grid"></i> Formulario 
+</h2>
+
+<form action="procesar.php" method="POST" enctype="multipart/form-data" class="row g-3">
+
+<fieldset class="border p-3">
+<legend>Datos Personales</legend>
+
+<div class="col-md-6">
+<label>Text</label>
+<input type="text" name="text" class="form-control" required>
+</div>
+
+<div class="col-md-6">
+<label>Password</label>
+<input type="password" name="password" class="form-control">
+</div>
+
+<div class="col-md-6">
+<label>Email</label>
+<input type="email" name="email" class="form-control">
+</div>
+
+<div class="col-md-6">
+<label>Number</label>
+<input type="number" name="number" class="form-control" min="0">
+</div>
+
+<div class="col-md-6">
+<label>Tel</label>
+<input type="tel" name="tel" class="form-control">
+</div>
+
+<div class="col-md-6">
+<label>URL</label>
+<input type="url" name="url" class="form-control">
+</div>
+
+<div class="col-md-6">
+<label>Search</label>
+<input type="search" name="search" class="form-control">
+</div>
+
+<div class="col-md-6">
+<label>Date</label>
+<input type="date" name="date" class="form-control">
+</div>
+
+<div class="col-md-6">
+<label>Datetime-local</label>
+<input type="datetime-local" name="datetime" class="form-control">
+</div>
+
+<div class="col-md-6">
+<label>Month</label>
+<input type="month" name="month" class="form-control">
+</div>
+
+<div class="col-md-6">
+<label>Week</label>
+<input type="week" name="week" class="form-control">
+</div>
+
+<div class="col-md-6">
+<label>Time</label>
+<input type="time" name="time" class="form-control">
+</div>
+
+<div class="col-md-6">
+<label>Color</label>
+<input type="color" name="color" class="form-control form-control-color">
+</div>
+
+<div class="col-md-6">
+<label>Range</label>
+<input type="range" name="range" min="0" max="100" oninput="actualizarRange(this.value)" class="form-range">
+<output id="valorRange">50</output>
+</div>
+
+<div class="col-md-6">
+<label>File</label>
+<input type="file" name="file" class="form-control">
+</div>
+
+<div class="col-md-6">
+<label>Hidden</label>
+<input type="hidden" name="hidden" value="valor_oculto">
+<input type="text" class="form-control" value="valor_oculto" disabled>
+</div>
+
+<div class="col-md-6">
+<label>Radio</label><br>
+<input type="radio" name="radio" value="Opcion1"> Opción 1
+<input type="radio" name="radio" value="Opcion2"> Opción 2
+</div>
+
+<div class="col-md-6">
+<label>Checkbox</label><br>
+<input type="checkbox" name="check[]" value="A"> A
+<input type="checkbox" name="check[]" value="B"> B
+<input type="checkbox" name="check[]" value="C"> C
+</div>
+
+<div class="col-md-6">
+<label>Select</label>
+<select name="select" class="form-select">
+<option>Uno</option>
+<option>Dos</option>
+<option>Tres</option>
+</select>
+</div>
+
+<div class="col-md-6">
+<label>Select Múltiple</label>
+<select name="selectMultiple[]" multiple class="form-select">
+<option>Rojo</option>
+<option>Azul</option>
+<option>Verde</option>
+</select>
+</div>
+
+<div class="col-12">
+<label>Textarea</label>
+<textarea name="textarea" class="form-control"></textarea>
+</div>
+
+<div class="col-md-6">
+<label>Datalist</label>
+<input list="opciones" name="datalist" class="form-control">
+<datalist id="opciones">
+<option value="HTML">
+<option value="CSS">
+<option value="JavaScript">
+</datalist>
+</div>
+
+<div class="col-md-6">
+<label>Progress</label>
+<progress value="70" max="100" class="w-100"></progress>
+</div>
+
+<div class="col-md-6">
+<label>Meter</label>
+<meter value="0.6">60%</meter>
+</div>
+
+<div class="col-12 text-center">
+<button type="submit" class="btn btn-primary">
+<i class="bi bi-send"></i> Enviar
+</button>
+
+<button type="reset" class="btn btn-secondary">
+<i class="bi bi-arrow-counterclockwise"></i> Reset
+</button>
+
+<button type="button" class="btn btn-warning" onclick="alert('Botón normal')">
+<i class="bi bi-hand-index"></i> Button
+</button>
+</div>
+
+</fieldset>
+
+</form>
+</div>
+</div>
+
+</body>
+</html>
